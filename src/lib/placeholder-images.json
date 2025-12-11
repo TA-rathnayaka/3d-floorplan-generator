@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "sample-floor-plan",
+      "description": "A sample 2D floor plan of a house, showing multiple bedrooms and bathrooms.",
+      "imageUrl": "https://images.unsplash.com/photo-1721244654195-943615c56ac4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmbG9vciUyMHBsYW58ZW58MHx8fHwxNzY0MzgyNDIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floor plan"
+    }
+  ]
+}
